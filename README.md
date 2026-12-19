@@ -6,3 +6,5 @@ LifeAnalytics株式会社が開発する、MUSE Glimmer 1.5向けのWindowsロ�
 
 - [製品仕様・検収基準](SPEC.md)
 - [リリースチェックリスト](RELEASE-CHECKLIST.md)
+
+- [公開資料の利用条件（無断改変・再配布不可）](LICENSE.md)
